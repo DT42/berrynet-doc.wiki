@@ -2,8 +2,8 @@
 
 There are two essential branches
 
-1. **gh-pages**: contains documentation deployment (HTML).
 1. **master**: contains documentation source code (Material for MkDocs).
+1. **gh-pages**: contains documentation deployment (HTML).
 
 # Local Run
 

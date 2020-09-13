@@ -2,12 +2,12 @@
 
 There are two essential branches
 
-1. **master**: contains documentation deployment (HTML).
-1. **source**: contains documentation source code (Material for MkDocs).
+1. **gh-pages**: contains documentation deployment (HTML).
+1. **master**: contains documentation source code (Material for MkDocs).
 
 # Local Run
 
-1. Switch to the **source** branch.
+1. Switch to the **master** branch.
 1. [Run the command](https://www.mkdocs.org/)
 
         $ mkdocs serve
@@ -16,13 +16,11 @@ There are two essential branches
 
 # Depolyment
 
-1. Build the latest source.
+1. Run the command
 
-        $ mkdocs build
+        $ mkdocs gh-deploy
 
-1. Collect the updates.
-1. Switch to the **master** branch.
-1. Commit the updates.
+1. (one-time) Set GitHub Pages to the **gh-pages** branch. 
 1. Open the URL http://doc.berrynet.org in browser.
 
 # Tips

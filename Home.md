@@ -10,7 +10,7 @@ There are two essential branches
 1. Switch to the **source** branch.
 1. [Run the command](https://www.mkdocs.org/)
 
-        $ mkdoc serve
+        $ mkdocs serve
 
 1. Open the URL http://localhost:8000 in browser.
 
@@ -18,7 +18,7 @@ There are two essential branches
 
 1. Build the latest source.
 
-        $ mkdoc build
+        $ mkdocs build
 
 1. Collect the updates.
 1. Switch to the **master** branch.

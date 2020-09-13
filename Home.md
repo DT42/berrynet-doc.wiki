@@ -13,3 +13,14 @@ There are two essential branches
         $ mkdoc serve
 
 1. Open the URL http://localhost:8000 in browser.
+
+# Depolyment
+
+1. Build the latest source.
+
+        $ mkdoc build
+
+1. Collect the updates.
+1. Switch to the **master** branch.
+1. Commit the updates.
+1. Open the URL http://doc.berrynet.org in browser.

@@ -24,3 +24,9 @@ There are two essential branches
 1. Switch to the **master** branch.
 1. Commit the updates.
 1. Open the URL http://doc.berrynet.org in browser.
+
+# Tips
+
+1. How to write indent code blocks?
+
+    Refer to this [clear solution](https://github.com/mkdocs/mkdocs/issues/282#issuecomment-385584659).
